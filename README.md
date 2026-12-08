@@ -97,9 +97,17 @@ Based on the practice dataset:
 - Highest-Margin Category: Accessories, with 46.1%.
 - Best Performing Month: July.
 
-## 📷 Dashboard Preview
+## 📊 Dashboard Preview
 
-Add your dashboard screenshots here.
+### 1. Dashboard Overview
+![Dashboard Overview](Screenshots/Dashboard_Overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Screenshots/Sales_Analysis.png)
+
+### 3. Product Performance
+![Product Performance](Screenshots/Product_Performance.png)
+
 
 ## 📚 Key Learnings
 
