@@ -117,7 +117,7 @@ Through this project, I gained practical experience in:
 
 Portfolio: https://shivashankar19.github.io/
 
-LinkedIn: Add your LinkedIn profile URL here.
+LinkedIn: https://www.linkedin.com/in/shivashankar-kancharla/
 
 ---
 
